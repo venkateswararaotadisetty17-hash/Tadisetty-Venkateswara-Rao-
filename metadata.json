@@ -1,0 +1,6 @@
+{
+  "name": "DayGrid",
+  "description": "100% offline daily schedule tracker structured as a tactile spreadsheet with real-time completion analytics, routine templates, and CSV/JSON backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
